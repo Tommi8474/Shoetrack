@@ -1,0 +1,10 @@
+{
+  "name": "ShoeTrack – Laufschuh-Tracker",
+  "short_name": "ShoeTrack",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1422",
+  "theme_color": "#101b2b",
+  "lang": "de",
+  "icons": []
+}
